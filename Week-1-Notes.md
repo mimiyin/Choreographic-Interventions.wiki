@@ -3,6 +3,7 @@
 ### The Conversation Continuum: 
 - Unison —> Call and Response —> Steering —> Counterpoint —> Serendipity
 - What parts of the walking exercise correspond to what parts of the continuum?
+- The Effort Graph for the Conversation Continuum
 
 ### What do we mean by technology today in 2015?
 
