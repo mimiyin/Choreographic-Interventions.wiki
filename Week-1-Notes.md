@@ -21,4 +21,6 @@
 - How do we move in X-Y space? (See example: start_to_finish)
 - What is the dramatic content in this simple animation?
 
+### What are the parameters of dance?
+
 ### What defines a path?
