@@ -4,6 +4,7 @@
 1. Provide a 1-sentence description of each block. 
    - What is the essence of each block?
    - Don't get bogged down in details.
+   - Where is the "heart" of the sketch?
 1. Identify the output.
    - Is this drawing something?
    - Making sounds?
