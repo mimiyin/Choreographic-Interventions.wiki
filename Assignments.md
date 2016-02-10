@@ -1,3 +1,6 @@
+### Week 3
+- [Your group's blog post here](http://linkgoeshere.com)
+
 ### Week 2
 - [Kat](http://wp.me/p61FDb-eH)
 - [Your group's blog post here](http://linkgoeshere.com)
