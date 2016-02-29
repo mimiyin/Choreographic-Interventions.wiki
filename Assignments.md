@@ -6,6 +6,7 @@
 ### Week 3
 - [Your group's blog post here](http://linkgoeshere.com)
 - [Muqing,Berit,Yue] (http://sabrinaaa.com/2016/02/22/choreographic-intervention-week-4/)
+- [Kat's Group] (http://wp.me/p61FDb-eZ)
 
 ### Week 2
 - [Kat](http://wp.me/p61FDb-eH)
