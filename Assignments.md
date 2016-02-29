@@ -1,6 +1,7 @@
 ### Week 4
 - [Your blog post here](http://linkgoeshere.com)
 - [Muqing Niu] (http://sabrinaaa.com/2016/02/29/choreographic-intervention-week4_play-with-shadow/)
+- [Kat] (http://wp.me/p61FDb-eL)
 
 ### Week 3
 - [Your group's blog post here](http://linkgoeshere.com)
